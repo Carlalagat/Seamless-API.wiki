@@ -20,21 +20,22 @@ To accelerate backend development, here is a detailed daily schedule and role di
 #### **9:00 AM – 9:30 AM:**  
 - Quick team meeting to review goals and confirm task assignments.  
 
-#### **Group 1 – Backend Structure & Routing**  
+#### **Group 4 – Backend Structure, Routing & Database Management**  
 - **9:30 AM – 10:30 AM:**  
   - Restructure the repository as per the new folder tree.  
   - Update `index.js` and move route files to `/src/routes/`.  
 - **10:30 AM – 12:00 PM:**  
   - Integrate middleware (`body-parser`, CORS if needed) and test base endpoints.  
+  - **Seeding the database, creating schemas, and migrating schemas to the database.**  
 
-#### **Group 2 – Controllers & DTOs**  
+#### **Group 2 and Group 1 – Controllers & DTOs**  
 - **9:30 AM – 10:30 AM:**  
   - Refactor `product.controller.js` to ensure clean separation of logic.  
   - Begin drafting `product.dto.js` for input validation and formatting.  
 - **10:30 AM – 12:00 PM:**  
   - Implement data validation in the DTO and update controller logic to use DTOs.  
 
-#### **Group 3 – Testing & Quality Assurance**  
+#### **Group 3 – Testing Endpoints (in Postman)**  
 - **9:30 AM – 10:30 AM:**  
   - Set up Jest configuration and write initial test cases for product endpoints.  
 - **10:30 AM – 12:00 PM:**  
@@ -48,10 +49,8 @@ To accelerate backend development, here is a detailed daily schedule and role di
 
 #### **Group 5 – Helpers & Integrations**  
 - **9:30 AM – 10:30 AM:**  
-  - Create the `/src/helpers/` folder and add necessary enums (e.g., status codes).  
+  - Create the `/src/helpers/` (it already exists) folder and add necessary enums (e.g., status codes).  
   - Plan for additional helper functions (e.g., formatting, error handling).  
-- **10:30 AM – 12:00 PM:**  
-  - Explore integration points for third-party services (Cloudinary, Nodemailer) and start configuration.  
 
 ---
 
