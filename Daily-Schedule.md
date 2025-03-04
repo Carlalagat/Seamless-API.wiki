@@ -1,13 +1,13 @@
 # Daily Schedule
 
 ## Overview
-This schedule outlines the tasks for each day during the first week. Every team member on the Frontend (12 members) and Backend (9 members) teams is assigned specific tasks to ensure continuous progress. Adjustments can be made for subsequent days based on progress and feedback.
+This schedule outlines the tasks for each day during the first week. Every team member on the Frontend (12 members) and Backend (9 members) teams is assigned specific tasks to ensure continuous progress. Adjustments can be made for subsequent days based on progress and feedback. Note that we do not work on weekends.
 
 ---
 
 ## Week 1: Day-by-Day Breakdown
 
-### Day 1 (Monday)
+### Day 1 (Tuesday - Today)
 
 #### Frontend Team (12 Members)
 - **Moses & Leek (Landing/Homepage):**
@@ -44,18 +44,18 @@ This schedule outlines the tasks for each day during the first week. Every team 
   - Begin drafting the API for password resets.
 - **Christine (Token Generation & Security):**
   - Establish JWT or equivalent for secure token generation.
-- **Janet (User Verification & Email Confirmation):**
+- **Ron (User Verification & Email Confirmation):**
   - Outline the user verification flow and email confirmation process.
 - **Carol (Database Schema):**
   - Design the preliminary database schema for user accounts.
 - **Joshua (Email Service Integration):**
   - Configure initial email service settings (SMTP or API integration).
-- **Ron (API Documentation & Testing):**
+- **Janet (API Documentation & Testing):**
   - Create a skeleton for API documentation and prepare testing tools.
 
 ---
 
-### Day 2 (Tuesday)
+### Day 2 (Wednesday)
 
 #### Frontend Team
 - **Moses & Leek:** 
@@ -85,18 +85,18 @@ This schedule outlines the tasks for each day during the first week. Every team 
   - Ensure data validation and role assignment are integrated.
 - **Francis & Eric:**
   - Develop the core logic for the Forget Password and Password Reset endpoints.
-- **Christine & Janet:**
+- **Christine & Ron:**
   - Implement token generation and begin testing email confirmation flows.
 - **Carol:**
   - Finalize the initial database schema.
 - **Joshua:**
   - Test email sending functionality with sample requests.
-- **Ron:**
+- **Janet:**
   - Document endpoints developed so far and prepare integration test cases.
 
 ---
 
-### Day 3 (Wednesday)
+### Day 3 (Thursday)
 
 #### Frontend Team
 - **All team members:**
@@ -115,14 +115,14 @@ This schedule outlines the tasks for each day during the first week. Every team 
   - Begin integration testing of the Authentication endpoints.
 - **Carla, Artkins, Francis, & Eric:**
   - Refine endpoints based on initial test feedback.
-- **Christine & Janet:**
+- **Christine & Ron:**
   - Ensure secure token and verification flows are functioning correctly.
-- **Carol, Joshua, & Ron:**
+- **Carol, Joshua, & Janet:**
   - Collaborate on database integration tests and update API documentation.
 
 ---
 
-### Day 4 (Thursday) & Day 5 (Friday)
+### Day 4 (Friday)
 
 #### Frontend Team
 - **Focus:**
@@ -132,7 +132,7 @@ This schedule outlines the tasks for each day during the first week. Every team 
 - **Daily Checkpoint:**
   - Each member reviews assigned pages for bugs and responsiveness.
 - **Team Meeting:**
-  - Conduct a mid-week review meeting to adjust tasks for remaining days.
+  - Conduct a mid-week review meeting to adjust tasks for the following week.
 
 #### Backend Team
 - **Focus:**
@@ -142,17 +142,8 @@ This schedule outlines the tasks for each day during the first week. Every team 
 - **Daily Checkpoint:**
   - Each backend member runs test cases and documents any issues.
 - **Team Meeting:**
-  - Mid-week review to ensure endpoint stability and address pending integration challenges.
+  - End-of-week review to ensure endpoint stability and address pending integration challenges.
 
 ---
 
-### Days 6 & 7 (Weekend)
-
-- **Catch-Up & Refinement:**
-  - Both teams use these days to resolve any pending issues, refine UI elements, and complete documentation.
-  - Schedule additional sync meetings if needed.
-  - Prepare detailed task lists for Week 2 based on progress achieved during Week 1.
-
----
-
-*This schedule is designed for continuous progress with daily tasks ensuring every team member is actively contributing. Adjustments can be made in subsequent weeks based on feedback and integration testing outcomes.*
+*This schedule is designed for continuous progress with daily tasks ensuring every team member is actively contributing. Weekends are non-working days. Adjustments can be made in subsequent weeks based on feedback and integration testing outcomes.*
